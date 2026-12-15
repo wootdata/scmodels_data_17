@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 572,
+							"texid": 0
+						}, 
+						{
+							"polys": 386,
+							"texid": 1
+						}, 
+						{
+							"polys": 133,
+							"texid": 2
+						}, 
+						{
+							"polys": 154,
+							"texid": 3
+						}, 
+						{
+							"polys": 60,
+							"texid": 4
+						}, 
+						{
+							"polys": 338,
+							"texid": 5
+						}, 
+						{
+							"polys": 36,
+							"texid": 6
+						}, 
+						{
+							"polys": 27,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 29,
+							"texid": 9
+						}, 
+						{
+							"polys": 97,
+							"texid": 10
+						}
+					],
 					"name": "clark_ref",
 					"polys": 1854,
 					"verts": 965

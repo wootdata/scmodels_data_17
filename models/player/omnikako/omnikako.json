@@ -20,6 +20,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 230,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}, 
+						{
+							"polys": 60,
+							"texid": 2
+						}, 
+						{
+							"polys": 121,
+							"texid": 3
+						}, 
+						{
+							"polys": 60,
+							"texid": 4
+						}, 
+						{
+							"polys": 100,
+							"texid": 5
+						}, 
+						{
+							"polys": 68,
+							"texid": 6
+						}, 
+						{
+							"polys": 68,
+							"texid": 7
+						}, 
+						{
+							"polys": 36,
+							"texid": 8
+						}, 
+						{
+							"polys": 76,
+							"texid": 9
+						}
+					],
 					"name": "template_terror",
 					"polys": 891,
 					"verts": 477
@@ -30,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 10
+						}
+					],
 					"name": "template_terror_bomb",
 					"polys": 52,
 					"verts": 28

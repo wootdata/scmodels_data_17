@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 995,
+							"texid": 0
+						}, 
+						{
+							"polys": 1632,
+							"texid": 1
+						}
+					],
 					"name": "dante_1",
 					"polys": 2627,
 					"verts": 1282
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 856,
+							"texid": 2
+						}, 
+						{
+							"polys": 1044,
+							"texid": 3
+						}, 
+						{
+							"polys": 1222,
+							"texid": 4
+						}
+					],
 					"name": "dante_1b",
 					"polys": 3122,
 					"verts": 1384

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1024,
+							"texid": 0
+						}
+					],
 					"name": "0",
 					"polys": 1024,
 					"verts": 328
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1024,
+							"texid": 0
+						}
+					],
 					"name": "1",
 					"polys": 1024,
 					"verts": 374
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 976,
+							"texid": 0
+						}, 
+						{
+							"polys": 48,
+							"texid": 1
+						}
+					],
 					"name": "2",
 					"polys": 1024,
 					"verts": 496
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 288,
+							"texid": 0
+						}
+					],
 					"name": "3",
 					"polys": 288,
 					"verts": 160

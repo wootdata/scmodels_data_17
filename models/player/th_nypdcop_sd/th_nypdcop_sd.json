@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 844,
+							"texid": 0
+						}, 
+						{
+							"polys": 508,
+							"texid": 1
+						}, 
+						{
+							"polys": 84,
+							"texid": 2
+						}, 
+						{
+							"polys": 66,
+							"texid": 3
+						}, 
+						{
+							"polys": 511,
+							"texid": 4
+						}, 
+						{
+							"polys": 423,
+							"texid": 5
+						}, 
+						{
+							"polys": 60,
+							"texid": 6
+						}, 
+						{
+							"polys": 62,
+							"texid": 7
+						}, 
+						{
+							"polys": 448,
+							"texid": 8
+						}, 
+						{
+							"polys": 150,
+							"texid": 9
+						}
+					],
 					"name": "nypd_ref",
 					"polys": 3156,
 					"verts": 1605

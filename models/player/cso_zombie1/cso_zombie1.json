@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1444,
+							"texid": 0
+						}
+					],
 					"name": "CSO_zombie_Host",
 					"polys": 1444,
 					"verts": 738

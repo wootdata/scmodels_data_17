@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 354,
+							"texid": 0
+						}, 
+						{
+							"polys": 168,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}
+					],
 					"name": "NTW_Body_B",
 					"polys": 618,
 					"verts": 387
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 122,
+							"texid": 2
+						}
+					],
 					"name": "NTW_2a",
 					"polys": 134,
 					"verts": 81
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 626,
+							"texid": 4
+						}
+					],
 					"name": "Gun",
 					"polys": 626,
 					"verts": 354

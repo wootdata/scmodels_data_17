@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1638,
+							"texid": 0
+						}, 
+						{
+							"polys": 1418,
+							"texid": 1
+						}
+					],
 					"name": "gena_hl1",
 					"polys": 3056,
 					"verts": 1659

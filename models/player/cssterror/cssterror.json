@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 374,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}, 
+						{
+							"polys": 214,
+							"texid": 2
+						}, 
+						{
+							"polys": 110,
+							"texid": 3
+						}
+					],
 					"name": "reference\\cssterror\\css_t_terror_legs_reference",
 					"polys": 700,
 					"verts": 362
@@ -35,6 +53,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 930,
+							"texid": 3
+						}, 
+						{
+							"polys": 290,
+							"texid": 4
+						}, 
+						{
+							"polys": 316,
+							"texid": 5
+						}, 
+						{
+							"polys": 28,
+							"texid": 1
+						}
+					],
 					"name": "reference\\cssterror\\css_t_terror_body_reference",
 					"polys": 1564,
 					"verts": 817
@@ -45,6 +81,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 498,
+							"texid": 1
+						}, 
+						{
+							"polys": 148,
+							"texid": 2
+						}, 
+						{
+							"polys": 10,
+							"texid": 0
+						}, 
+						{
+							"polys": 30,
+							"texid": 3
+						}, 
+						{
+							"polys": 252,
+							"texid": 5
+						}
+					],
 					"name": "reference\\cssterror\\css_t_terror_head_reference",
 					"polys": 938,
 					"verts": 491

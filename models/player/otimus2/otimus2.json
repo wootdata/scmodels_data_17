@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 755,
+							"texid": 0
+						}, 
+						{
+							"polys": 195,
+							"texid": 1
+						}, 
+						{
+							"polys": 26,
+							"texid": 2
+						}, 
+						{
+							"polys": 368,
+							"texid": 3
+						}, 
+						{
+							"polys": 40,
+							"texid": 4
+						}, 
+						{
+							"polys": 108,
+							"texid": 5
+						}, 
+						{
+							"polys": 32,
+							"texid": 6
+						}, 
+						{
+							"polys": 495,
+							"texid": 7
+						}
+					],
 					"name": "otis",
 					"polys": 2019,
 					"verts": 1111
@@ -35,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 8
+						}, 
+						{
+							"polys": 286,
+							"texid": 9
+						}
+					],
 					"name": "brazo",
 					"polys": 462,
 					"verts": 240

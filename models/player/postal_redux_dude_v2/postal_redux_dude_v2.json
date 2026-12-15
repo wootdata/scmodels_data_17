@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3772,
+							"texid": 0
+						}
+					],
 					"name": "breduxdude",
 					"polys": 3772,
 					"verts": 2048
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 317,
+							"texid": 0
+						}
+					],
 					"name": "breduxdudet",
 					"polys": 317,
 					"verts": 219

@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 0
+						}, 
+						{
+							"polys": 230,
+							"texid": 1
+						}, 
+						{
+							"polys": 42,
+							"texid": 2
+						}, 
+						{
+							"polys": 224,
+							"texid": 3
+						}, 
+						{
+							"polys": 42,
+							"texid": 4
+						}, 
+						{
+							"polys": 166,
+							"texid": 5
+						}, 
+						{
+							"polys": 46,
+							"texid": 6
+						}, 
+						{
+							"polys": 172,
+							"texid": 7
+						}, 
+						{
+							"polys": 16,
+							"texid": 8
+						}
+					],
 					"name": "barret",
 					"polys": 1078,
 					"verts": 603

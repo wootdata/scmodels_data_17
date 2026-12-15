@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1506,
+							"texid": 0
+						}
+					],
 					"name": "stalker4",
 					"polys": 1506,
 					"verts": 928
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2459,
+							"texid": 0
+						}
+					],
 					"name": "stalker3",
 					"polys": 2459,
 					"verts": 1468
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2873,
+							"texid": 0
+						}
+					],
 					"name": "stalker2",
 					"polys": 2873,
 					"verts": 1755
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2398,
+							"texid": 0
+						}
+					],
 					"name": "stalker",
 					"polys": 2398,
 					"verts": 1352

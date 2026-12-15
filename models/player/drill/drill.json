@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 383,
+							"texid": 0
+						}
+					],
 					"name": "DM_Drill_reference",
 					"polys": 383,
 					"verts": 212

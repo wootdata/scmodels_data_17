@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1546,
+							"texid": 0
+						}
+					],
 					"name": "motoko_hands",
 					"polys": 1546,
 					"verts": 792
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3256,
+							"texid": 1
+						}, 
+						{
+							"polys": 390,
+							"texid": 2
+						}
+					],
 					"name": "motoko_head_fix3",
 					"polys": 3646,
 					"verts": 1888
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 104,
+							"texid": 3
+						}
+					],
 					"name": "motoko_eyes_fix3",
 					"polys": 104,
 					"verts": 74
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3074,
+							"texid": 2
+						}, 
+						{
+							"polys": 2,
+							"texid": 4
+						}
+					],
 					"name": "motoko_body_up_fix",
 					"polys": 3076,
 					"verts": 1606
@@ -65,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3280,
+							"texid": 2
+						}, 
+						{
+							"polys": 52,
+							"texid": 4
+						}
+					],
 					"name": "motoko_body_down_fix",
 					"polys": 3332,
 					"verts": 1810
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1736,
+							"texid": 2
+						}
+					],
 					"name": "motoko_misc1",
 					"polys": 1736,
 					"verts": 990
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1020,
+							"texid": 2
+						}
+					],
 					"name": "motoko_misc2",
 					"polys": 1020,
 					"verts": 636
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2679,
+							"texid": 5
+						}
+					],
 					"name": "motoko_hair1_fix",
 					"polys": 2679,
 					"verts": 2013
@@ -105,6 +165,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 532,
+							"texid": 5
+						}, 
+						{
+							"polys": 832,
+							"texid": 1
+						}
+					],
 					"name": "motoko_hair2_fix",
 					"polys": 1364,
 					"verts": 1030

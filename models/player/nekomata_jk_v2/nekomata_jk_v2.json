@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 28,
+							"texid": 0
+						}, 
+						{
+							"polys": 84,
+							"texid": 1
+						}, 
+						{
+							"polys": 806,
+							"texid": 2
+						}, 
+						{
+							"polys": 836,
+							"texid": 3
+						}, 
+						{
+							"polys": 120,
+							"texid": 4
+						}, 
+						{
+							"polys": 637,
+							"texid": 5
+						}, 
+						{
+							"polys": 708,
+							"texid": 6
+						}
+					],
 					"name": "nekomata_blazer_head1",
 					"polys": 3219,
 					"verts": 1775

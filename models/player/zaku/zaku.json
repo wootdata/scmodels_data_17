@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 430,
+							"texid": 0
+						}, 
+						{
+							"polys": 281,
+							"texid": 1
+						}, 
+						{
+							"polys": 580,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 380,
+							"texid": 4
+						}
+					],
 					"name": "model",
 					"polys": 1687,
 					"verts": 1031
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 222,
+							"texid": 2
+						}
+					],
 					"name": "pack",
 					"polys": 222,
 					"verts": 111

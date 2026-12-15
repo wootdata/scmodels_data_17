@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 14,
+							"texid": 0
+						}, 
+						{
+							"polys": 1814,
+							"texid": 1
+						}, 
+						{
+							"polys": 14,
+							"texid": 2
+						}, 
+						{
+							"polys": 224,
+							"texid": 3
+						}, 
+						{
+							"polys": 384,
+							"texid": 4
+						}
+					],
 					"name": "airborne_head",
 					"polys": 2450,
 					"verts": 1319
@@ -35,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1200,
+							"texid": 5
+						}, 
+						{
+							"polys": 1491,
+							"texid": 6
+						}
+					],
 					"name": "airborne_soldiergear",
 					"polys": 2691,
 					"verts": 1406
@@ -45,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1225,
+							"texid": 7
+						}, 
+						{
+							"polys": 1096,
+							"texid": 5
+						}
+					],
 					"name": "airborne_chest",
 					"polys": 2321,
 					"verts": 1191
@@ -55,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1078,
+							"texid": 5
+						}
+					],
 					"name": "airborne_leg",
 					"polys": 1078,
 					"verts": 545

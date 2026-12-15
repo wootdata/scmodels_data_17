@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 118,
+							"texid": 0
+						}, 
+						{
+							"polys": 4,
+							"texid": 1
+						}
+					],
 					"name": "minigeisha",
 					"polys": 122,
 					"verts": 82

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1552,
+							"texid": 0
+						}, 
+						{
+							"polys": 1384,
+							"texid": 1
+						}
+					],
 					"name": "manos",
 					"polys": 2936,
 					"verts": 1622
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 856,
+							"texid": 2
+						}, 
+						{
+							"polys": 1148,
+							"texid": 3
+						}, 
+						{
+							"polys": 812,
+							"texid": 4
+						}
+					],
 					"name": "brazos",
 					"polys": 2816,
 					"verts": 1651
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3744,
+							"texid": 5
+						}
+					],
 					"name": "head",
 					"polys": 3744,
 					"verts": 1892
@@ -55,6 +85,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1080,
+							"texid": 6
+						}, 
+						{
+							"polys": 1328,
+							"texid": 7
+						}, 
+						{
+							"polys": 408,
+							"texid": 8
+						}
+					],
 					"name": "capa",
 					"polys": 2816,
 					"verts": 1459
@@ -65,6 +109,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2026,
+							"texid": 9
+						}, 
+						{
+							"polys": 1600,
+							"texid": 10
+						}
+					],
 					"name": "pants",
 					"polys": 3626,
 					"verts": 1933
@@ -75,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2201,
+							"texid": 2
+						}
+					],
 					"name": "otro",
 					"polys": 2201,
 					"verts": 1460
@@ -85,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1955,
+							"texid": 11
+						}
+					],
 					"name": "hair1",
 					"polys": 1955,
 					"verts": 1288
@@ -95,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2363,
+							"texid": 11
+						}
+					],
 					"name": "hair2",
 					"polys": 2363,
 					"verts": 1628
@@ -105,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1586,
+							"texid": 12
+						}
+					],
 					"name": "espada",
 					"polys": 1586,
 					"verts": 801

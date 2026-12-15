@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1925,
+							"texid": 0
+						}
+					],
 					"name": "hair1",
 					"polys": 1925,
 					"verts": 972
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 744,
+							"texid": 0
+						}
+					],
 					"name": "hair2",
 					"polys": 744,
 					"verts": 394
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1544,
+							"texid": 0
+						}
+					],
 					"name": "hair3",
 					"polys": 1544,
 					"verts": 784
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1543,
+							"texid": 0
+						}
+					],
 					"name": "Twin_L",
 					"polys": 1543,
 					"verts": 781
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1543,
+							"texid": 0
+						}
+					],
 					"name": "Twin_R",
 					"polys": 1543,
 					"verts": 781
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2214,
+							"texid": 1
+						}
+					],
 					"name": "Head1",
 					"polys": 2214,
 					"verts": 1171
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2246,
+							"texid": 1
+						}
+					],
 					"name": "Head2",
 					"polys": 2246,
 					"verts": 1330
@@ -95,6 +137,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 924,
+							"texid": 2
+						}, 
+						{
+							"polys": 62,
+							"texid": 3
+						}, 
+						{
+							"polys": 38,
+							"texid": 4
+						}
+					],
 					"name": "Hop",
 					"polys": 1024,
 					"verts": 571
@@ -105,6 +161,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 512,
+							"texid": 5
+						}, 
+						{
+							"polys": 512,
+							"texid": 6
+						}
+					],
 					"name": "Bunny_Ear",
 					"polys": 1024,
 					"verts": 548
@@ -115,6 +181,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 372,
+							"texid": 6
+						}, 
+						{
+							"polys": 1240,
+							"texid": 5
+						}
+					],
 					"name": "GF_UMP9_Bunny_Op2",
 					"polys": 1612,
 					"verts": 810
@@ -125,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2027,
+							"texid": 4
+						}
+					],
 					"name": "GF_UMP9_Bunny_Top_L",
 					"polys": 2027,
 					"verts": 1045
@@ -135,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2163,
+							"texid": 4
+						}
+					],
 					"name": "GF_UMP9_Bunny_Top_R",
 					"polys": 2163,
 					"verts": 1117
@@ -145,6 +233,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2184,
+							"texid": 6
+						}, 
+						{
+							"polys": 1404,
+							"texid": 5
+						}
+					],
 					"name": "GF_UMP9_Bunny_Top2",
 					"polys": 3588,
 					"verts": 1936
@@ -155,6 +253,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1714,
+							"texid": 4
+						}, 
+						{
+							"polys": 1896,
+							"texid": 6
+						}
+					],
 					"name": "GF_UMP9_Bunny_Leg",
 					"polys": 3610,
 					"verts": 1828

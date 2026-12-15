@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2976,
+							"texid": 0
+						}
+					],
 					"name": "pants2 2",
 					"polys": 2976,
 					"verts": 1533
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 810,
+							"texid": 1
+						}
+					],
 					"name": "pants2v3 2",
 					"polys": 810,
 					"verts": 450
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 694,
+							"texid": 2
+						}, 
+						{
+							"polys": 1030,
+							"texid": 3
+						}
+					],
 					"name": "upper2v2 2",
 					"polys": 1724,
 					"verts": 939
@@ -55,6 +77,7 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "gear1 2",
 					"polys": 0,
 					"verts": 0
@@ -65,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2182,
+							"texid": 4
+						}
+					],
 					"name": "gear4 2",
 					"polys": 2182,
 					"verts": 1172
@@ -75,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1670,
+							"texid": 4
+						}
+					],
 					"name": "gear4v2 2",
 					"polys": 1670,
 					"verts": 877
@@ -85,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 746,
+							"texid": 5
+						}
+					],
 					"name": "gear3 2",
 					"polys": 746,
 					"verts": 443
@@ -95,6 +136,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 848,
+							"texid": 6
+						}
+					],
 					"name": "hands 2",
 					"polys": 848,
 					"verts": 434
@@ -105,6 +152,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 693,
+							"texid": 7
+						}, 
+						{
+							"polys": 189,
+							"texid": 8
+						}, 
+						{
+							"polys": 576,
+							"texid": 9
+						}, 
+						{
+							"polys": 7,
+							"texid": 10
+						}, 
+						{
+							"polys": 7,
+							"texid": 11
+						}, 
+						{
+							"polys": 1562,
+							"texid": 12
+						}, 
+						{
+							"polys": 281,
+							"texid": 13
+						}, 
+						{
+							"polys": 68,
+							"texid": 14
+						}
+					],
 					"name": "head 6 4",
 					"polys": 3383,
 					"verts": 1866
@@ -115,6 +196,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 7,
+							"texid": 10
+						}, 
+						{
+							"polys": 7,
+							"texid": 11
+						}
+					],
 					"name": "eyeballs 2",
 					"polys": 14,
 					"verts": 18

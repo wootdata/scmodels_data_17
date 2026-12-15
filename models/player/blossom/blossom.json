@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 930,
+							"texid": 0
+						}
+					],
 					"name": "blossom",
 					"polys": 930,
 					"verts": 487

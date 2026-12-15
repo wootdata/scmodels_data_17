@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1188,
+							"texid": 0
+						}, 
+						{
+							"polys": 293,
+							"texid": 1
+						}
+					],
 					"name": "kate_swedish_hat_body",
 					"polys": 1481,
 					"verts": 778
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 77,
+							"texid": 2
+						}, 
+						{
+							"polys": 539,
+							"texid": 3
+						}, 
+						{
+							"polys": 344,
+							"texid": 4
+						}
+					],
 					"name": "kate_swedish_hat_kate_head_hat",
 					"polys": 960,
 					"verts": 559
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 25,
+							"texid": 5
+						}
+					],
 					"name": "kate_swedish_hat_kate_head_glass",
 					"polys": 25,
 					"verts": 32

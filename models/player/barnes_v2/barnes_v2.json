@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 459,
+							"texid": 0
+						}, 
+						{
+							"polys": 203,
+							"texid": 1
+						}
+					],
 					"name": "barnes",
 					"polys": 662,
 					"verts": 351

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 407,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}
+					],
 					"name": "bear(reference)",
 					"polys": 463,
 					"verts": 238

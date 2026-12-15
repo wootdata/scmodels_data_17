@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2937,
+							"texid": 0
+						}
+					],
 					"name": "SSIori_Head_REF",
 					"polys": 2937,
 					"verts": 1541
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1305,
+							"texid": 0
+						}
+					],
 					"name": "SSIori_pants_REF",
 					"polys": 1305,
 					"verts": 672
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2090,
+							"texid": 0
+						}
+					],
 					"name": "SSIori_torso_REF",
 					"polys": 2090,
 					"verts": 1069
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 750,
+							"texid": 0
+						}
+					],
 					"name": "SSIori_Hands_REF",
 					"polys": 750,
 					"verts": 386

@@ -20,6 +20,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 451,
+							"texid": 0
+						}, 
+						{
+							"polys": 701,
+							"texid": 1
+						}, 
+						{
+							"polys": 512,
+							"texid": 2
+						}, 
+						{
+							"polys": 185,
+							"texid": 3
+						}, 
+						{
+							"polys": 179,
+							"texid": 4
+						}, 
+						{
+							"polys": 62,
+							"texid": 5
+						}, 
+						{
+							"polys": 383,
+							"texid": 6
+						}, 
+						{
+							"polys": 520,
+							"texid": 7
+						}, 
+						{
+							"polys": 457,
+							"texid": 8
+						}
+					],
 					"name": "ActionTrueGear",
 					"polys": 3450,
 					"verts": 1868

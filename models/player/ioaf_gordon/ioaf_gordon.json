@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 924,
+							"texid": 0
+						}, 
+						{
+							"polys": 342,
+							"texid": 1
+						}
+					],
 					"name": "Gordon_head",
 					"polys": 1266,
 					"verts": 686
@@ -35,6 +45,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 286,
+							"texid": 2
+						}, 
+						{
+							"polys": 168,
+							"texid": 3
+						}, 
+						{
+							"polys": 140,
+							"texid": 4
+						}, 
+						{
+							"polys": 184,
+							"texid": 5
+						}, 
+						{
+							"polys": 950,
+							"texid": 6
+						}, 
+						{
+							"polys": 80,
+							"texid": 7
+						}
+					],
 					"name": "upper_uniform",
 					"polys": 1808,
 					"verts": 957
@@ -45,6 +81,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 8
+						}, 
+						{
+							"polys": 260,
+							"texid": 9
+						}, 
+						{
+							"polys": 208,
+							"texid": 10
+						}, 
+						{
+							"polys": 320,
+							"texid": 11
+						}, 
+						{
+							"polys": 78,
+							"texid": 12
+						}, 
+						{
+							"polys": 1138,
+							"texid": 13
+						}
+					],
 					"name": "low_uniform",
 					"polys": 2334,
 					"verts": 1380
@@ -55,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 436,
+							"texid": 14
+						}
+					],
 					"name": "prop_rope",
 					"polys": 436,
 					"verts": 226
@@ -65,6 +133,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 550,
+							"texid": 15
+						}, 
+						{
+							"polys": 4,
+							"texid": 16
+						}
+					],
 					"name": "prop_laptop",
 					"polys": 554,
 					"verts": 329
@@ -75,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 17
+						}
+					],
 					"name": "teammark",
 					"polys": 44,
 					"verts": 28

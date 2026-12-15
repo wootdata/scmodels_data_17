@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 156,
+							"texid": 0
+						}
+					],
 					"name": "null_fixed",
 					"polys": 156,
 					"verts": 104
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 1
+						}, 
+						{
+							"polys": 969,
+							"texid": 2
+						}
+					],
 					"name": "leg_fixed",
 					"polys": 1143,
 					"verts": 628
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1890,
+							"texid": 1
+						}, 
+						{
+							"polys": 288,
+							"texid": 2
+						}
+					],
 					"name": "head_fixed",
 					"polys": 2178,
 					"verts": 1104
@@ -55,6 +81,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1103,
+							"texid": 1
+						}, 
+						{
+							"polys": 809,
+							"texid": 2
+						}
+					],
 					"name": "body_fixed",
 					"polys": 1912,
 					"verts": 1061

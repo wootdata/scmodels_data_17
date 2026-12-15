@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 646,
+							"texid": 0
+						}
+					],
 					"name": "dawn",
 					"polys": 646,
 					"verts": 325

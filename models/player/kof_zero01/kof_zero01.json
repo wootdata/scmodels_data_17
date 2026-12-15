@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3785,
+							"texid": 0
+						}
+					],
 					"name": "ZERO01_BODY",
 					"polys": 3785,
 					"verts": 1934
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1216,
+							"texid": 0
+						}
+					],
 					"name": "ZERO01_COAT",
 					"polys": 1216,
 					"verts": 693
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1646,
+							"texid": 0
+						}
+					],
 					"name": "ZERO01_HEAD",
 					"polys": 1646,
 					"verts": 872

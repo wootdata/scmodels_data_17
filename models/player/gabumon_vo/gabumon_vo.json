@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 314,
+							"texid": 0
+						}, 
+						{
+							"polys": 228,
+							"texid": 1
+						}, 
+						{
+							"polys": 154,
+							"texid": 2
+						}, 
+						{
+							"polys": 154,
+							"texid": 3
+						}, 
+						{
+							"polys": 228,
+							"texid": 4
+						}, 
+						{
+							"polys": 154,
+							"texid": 5
+						}
+					],
 					"name": "all_seeing",
 					"polys": 1232,
 					"verts": 808
@@ -35,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1223,
+							"texid": 6
+						}, 
+						{
+							"polys": 483,
+							"texid": 7
+						}
+					],
 					"name": "gabu",
 					"polys": 1706,
 					"verts": 903
@@ -45,11 +81,43 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1040,
+							"texid": 6
+						}, 
+						{
+							"polys": 2339,
+							"texid": 7
+						}, 
+						{
+							"polys": 33,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}
+					],
 					"name": "gabu_pelt_blush",
 					"polys": 3420,
 					"verts": 1830
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1040,
+							"texid": 6
+						}, 
+						{
+							"polys": 2339,
+							"texid": 7
+						}, 
+						{
+							"polys": 33,
+							"texid": 4
+						}
+					],
 					"name": "gabu_pelt",
 					"polys": 3412,
 					"verts": 1822

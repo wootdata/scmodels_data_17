@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1174,
+							"texid": 0
+						}
+					],
 					"name": "frieza2",
 					"polys": 1174,
 					"verts": 622

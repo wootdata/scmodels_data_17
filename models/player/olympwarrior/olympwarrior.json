@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 934,
+							"texid": 0
+						}
+					],
 					"name": "johnny",
 					"polys": 934,
 					"verts": 476
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 934,
+							"texid": 0
+						}
+					],
 					"name": "johnny_2",
 					"polys": 934,
 					"verts": 476

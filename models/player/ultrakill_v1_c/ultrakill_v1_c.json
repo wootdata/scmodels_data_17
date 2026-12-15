@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1556,
+							"texid": 0
+						}, 
+						{
+							"polys": 1072,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}
+					],
 					"name": "v1_ref_colorable",
 					"polys": 2720,
 					"verts": 1570

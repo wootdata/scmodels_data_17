@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1388,
+							"texid": 0
+						}
+					],
 					"name": "claude_reference",
 					"polys": 1388,
 					"verts": 714

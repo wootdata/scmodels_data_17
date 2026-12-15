@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1955,
+							"texid": 0
+						}
+					],
 					"name": "Arch-Devil",
 					"polys": 1955,
 					"verts": 1170
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1943,
+							"texid": 0
+						}
+					],
 					"name": "Arch-Devil00",
 					"polys": 1943,
 					"verts": 1164
@@ -24,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1776,
+							"texid": 1
+						}
+					],
 					"name": "Arch-Devil01",
 					"polys": 1776,
 					"verts": 1366
@@ -34,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1955,
+							"texid": 2
+						}
+					],
 					"name": "x1",
 					"polys": 1955,
 					"verts": 1170
@@ -44,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1943,
+							"texid": 2
+						}
+					],
 					"name": "x2",
 					"polys": 1943,
 					"verts": 1164
@@ -54,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1776,
+							"texid": 3
+						}
+					],
 					"name": "x3",
 					"polys": 1776,
 					"verts": 1366
@@ -64,6 +100,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4,
+							"texid": 4
+						}
+					],
 					"name": "eyes",
 					"polys": 4,
 					"verts": 8
@@ -74,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 5
+						}
+					],
 					"name": "effect",
 					"polys": 180,
 					"verts": 144

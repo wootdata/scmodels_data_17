@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 648,
+							"texid": 0
+						}, 
+						{
+							"polys": 369,
+							"texid": 1
+						}
+					],
 					"name": "freeman_ref",
 					"polys": 1017,
 					"verts": 548

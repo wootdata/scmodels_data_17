@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3095,
+							"texid": 0
+						}
+					],
 					"name": "NARAKU_BODY",
 					"polys": 3095,
 					"verts": 1605
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3429,
+							"texid": 1
+						}
+					],
 					"name": "NARAKU_HEAD",
 					"polys": 3429,
 					"verts": 1989

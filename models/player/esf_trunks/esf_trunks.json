@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 436,
+							"texid": 0
+						}, 
+						{
+							"polys": 687,
+							"texid": 1
+						}, 
+						{
+							"polys": 102,
+							"texid": 2
+						}
+					],
 					"name": "trunks",
 					"polys": 1225,
 					"verts": 571

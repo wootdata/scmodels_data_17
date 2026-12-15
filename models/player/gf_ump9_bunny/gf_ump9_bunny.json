@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1816,
+							"texid": 0
+						}
+					],
 					"name": "hair1",
 					"polys": 1816,
 					"verts": 908
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2736,
+							"texid": 0
+						}
+					],
 					"name": "hair2",
 					"polys": 2736,
 					"verts": 1337
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1306,
+							"texid": 0
+						}
+					],
 					"name": "hair3",
 					"polys": 1306,
 					"verts": 681
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3254,
+							"texid": 0
+						}
+					],
 					"name": "Twin",
 					"polys": 3254,
 					"verts": 1654
@@ -65,6 +89,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3086,
+							"texid": 1
+						}, 
+						{
+							"polys": 73,
+							"texid": 2
+						}, 
+						{
+							"polys": 640,
+							"texid": 3
+						}, 
+						{
+							"polys": 16,
+							"texid": 4
+						}
+					],
 					"name": "Face",
 					"polys": 3815,
 					"verts": 2038
@@ -75,6 +117,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 964,
+							"texid": 5
+						}, 
+						{
+							"polys": 512,
+							"texid": 6
+						}
+					],
 					"name": "Op1",
 					"polys": 1476,
 					"verts": 776
@@ -85,6 +137,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 372,
+							"texid": 5
+						}, 
+						{
+							"polys": 1240,
+							"texid": 6
+						}
+					],
 					"name": "Op2",
 					"polys": 1612,
 					"verts": 810
@@ -95,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2032,
+							"texid": 7
+						}
+					],
 					"name": "Op3",
 					"polys": 2032,
 					"verts": 1036
@@ -105,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2042,
+							"texid": 2
+						}
+					],
 					"name": "Top_L",
 					"polys": 2042,
 					"verts": 1054
@@ -115,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2167,
+							"texid": 2
+						}
+					],
 					"name": "Top_R",
 					"polys": 2167,
 					"verts": 1121
@@ -125,6 +205,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2184,
+							"texid": 5
+						}, 
+						{
+							"polys": 1404,
+							"texid": 6
+						}
+					],
 					"name": "Top2",
 					"polys": 3588,
 					"verts": 1936
@@ -135,6 +225,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1714,
+							"texid": 2
+						}, 
+						{
+							"polys": 1896,
+							"texid": 5
+						}
+					],
 					"name": "Leg",
 					"polys": 3610,
 					"verts": 1828

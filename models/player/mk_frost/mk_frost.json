@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2735,
+							"texid": 0
+						}
+					],
 					"name": "FROST",
 					"polys": 2735,
 					"verts": 1483

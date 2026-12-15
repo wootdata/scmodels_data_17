@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 302,
+							"texid": 0
+						}, 
+						{
+							"polys": 259,
+							"texid": 1
+						}
+					],
 					"name": "medium_body",
 					"polys": 561,
 					"verts": 288
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 132,
+							"texid": 2
+						}
+					],
 					"name": "helmet2",
 					"polys": 132,
 					"verts": 68
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 341,
+							"texid": 3
+						}
+					],
 					"name": "head1",
 					"polys": 341,
 					"verts": 192
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 244,
+							"texid": 0
+						}
+					],
 					"name": "medium_gear",
 					"polys": 244,
 					"verts": 139

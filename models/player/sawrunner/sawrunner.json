@@ -4,6 +4,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 294,
+							"texid": 0
+						}, 
+						{
+							"polys": 67,
+							"texid": 1
+						}, 
+						{
+							"polys": 131,
+							"texid": 2
+						}, 
+						{
+							"polys": 132,
+							"texid": 3
+						}, 
+						{
+							"polys": 14,
+							"texid": 4
+						}, 
+						{
+							"polys": 415,
+							"texid": 5
+						}, 
+						{
+							"polys": 219,
+							"texid": 6
+						}, 
+						{
+							"polys": 144,
+							"texid": 7
+						}, 
+						{
+							"polys": 489,
+							"texid": 8
+						}, 
+						{
+							"polys": 504,
+							"texid": 9
+						}
+					],
 					"name": "ref1",
 					"polys": 2409,
 					"verts": 1246

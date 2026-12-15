@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 477,
+							"texid": 0
+						}
+					],
 					"name": "hvyweapon",
 					"polys": 477,
 					"verts": 277

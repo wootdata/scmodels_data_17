@@ -20,6 +20,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}, 
+						{
+							"polys": 166,
+							"texid": 1
+						}, 
+						{
+							"polys": 127,
+							"texid": 2
+						}, 
+						{
+							"polys": 73,
+							"texid": 3
+						}, 
+						{
+							"polys": 48,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 5
+						}, 
+						{
+							"polys": 20,
+							"texid": 6
+						}, 
+						{
+							"polys": 16,
+							"texid": 7
+						}, 
+						{
+							"polys": 483,
+							"texid": 8
+						}, 
+						{
+							"polys": 140,
+							"texid": 9
+						}
+					],
 					"name": "annie_dm",
 					"polys": 1105,
 					"verts": 583

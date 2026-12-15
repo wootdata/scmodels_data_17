@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 0
+						}, 
+						{
+							"polys": 1078,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 1222,
 					"verts": 643
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2594,
+							"texid": 2
+						}
+					],
 					"name": "body",
 					"polys": 2594,
 					"verts": 1315
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1902,
+							"texid": 3
+						}
+					],
 					"name": "leg",
 					"polys": 1902,
 					"verts": 985
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1210,
+							"texid": 4
+						}
+					],
 					"name": "cab",
 					"polys": 1210,
 					"verts": 647
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1116,
+							"texid": 5
+						}
+					],
 					"name": "best",
 					"polys": 1116,
 					"verts": 623

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 98,
+							"texid": 0
+						}, 
+						{
+							"polys": 518,
+							"texid": 1
+						}
+					],
 					"name": "HHEV",
 					"polys": 616,
 					"verts": 329

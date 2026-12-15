@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1551,
+							"texid": 0
+						}
+					],
 					"name": "haircollar1",
 					"polys": 1551,
 					"verts": 929
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3655,
+							"texid": 0
+						}
+					],
 					"name": "haircollar2",
 					"polys": 3655,
 					"verts": 2017
@@ -40,6 +52,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 1
+						}, 
+						{
+							"polys": 2138,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 2586,
 					"verts": 1381
@@ -50,6 +72,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 912,
+							"texid": 3
+						}, 
+						{
+							"polys": 1524,
+							"texid": 4
+						}
+					],
 					"name": "body",
 					"polys": 2436,
 					"verts": 1321
@@ -60,6 +92,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 584,
+							"texid": 4
+						}
+					],
 					"name": "op",
 					"polys": 584,
 					"verts": 305
@@ -70,6 +108,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1608,
+							"texid": 4
+						}
+					],
 					"name": "dress",
 					"polys": 1608,
 					"verts": 800
@@ -80,6 +124,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1636,
+							"texid": 5
+						}
+					],
 					"name": "boots",
 					"polys": 1636,
 					"verts": 828
@@ -90,6 +140,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1894,
+							"texid": 3
+						}
+					],
 					"name": "leg",
 					"polys": 1894,
 					"verts": 977
@@ -100,6 +156,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3868,
+							"texid": 6
+						}, 
+						{
+							"polys": 512,
+							"texid": 7
+						}
+					],
 					"name": "mainglasses",
 					"polys": 4380,
 					"verts": 1632
@@ -110,6 +176,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 600,
+							"texid": 6
+						}, 
+						{
+							"polys": 360,
+							"texid": 8
+						}
+					],
 					"name": "nosething",
 					"polys": 960,
 					"verts": 426
@@ -120,6 +196,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1556,
+							"texid": 7
+						}
+					],
 					"name": "lenses",
 					"polys": 1556,
 					"verts": 831
@@ -130,6 +212,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1382,
+							"texid": 9
+						}
+					],
 					"name": "jacket",
 					"polys": 1382,
 					"verts": 495
@@ -140,6 +228,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 58,
+							"texid": 10
+						}, 
+						{
+							"polys": 2017,
+							"texid": 9
+						}, 
+						{
+							"polys": 160,
+							"texid": 11
+						}
+					],
 					"name": "jacket2",
 					"polys": 2235,
 					"verts": 940
@@ -150,6 +252,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 960,
+							"texid": 12
+						}
+					],
 					"name": "sphere",
 					"polys": 960,
 					"verts": 482
@@ -160,6 +268,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 112,
+							"texid": 13
+						}, 
+						{
+							"polys": 16,
+							"texid": 14
+						}
+					],
 					"name": "horns",
 					"polys": 128,
 					"verts": 68

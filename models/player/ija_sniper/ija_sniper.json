@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 64,
+							"texid": 0
+						}, 
+						{
+							"polys": 764,
+							"texid": 1
+						}, 
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 350,
+							"texid": 3
+						}, 
+						{
+							"polys": 132,
+							"texid": 4
+						}
+					],
 					"name": "sniper",
 					"polys": 1366,
 					"verts": 710

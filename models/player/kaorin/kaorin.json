@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 0
+						}, 
+						{
+							"polys": 594,
+							"texid": 1
+						}
+					],
 					"name": "kaorinreference5",
 					"polys": 774,
 					"verts": 264

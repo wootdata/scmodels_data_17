@@ -20,11 +20,63 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 114,
+							"texid": 0
+						}, 
+						{
+							"polys": 328,
+							"texid": 1
+						}, 
+						{
+							"polys": 68,
+							"texid": 2
+						}, 
+						{
+							"polys": 40,
+							"texid": 3
+						}, 
+						{
+							"polys": 6,
+							"texid": 4
+						}, 
+						{
+							"polys": 68,
+							"texid": 5
+						}
+					],
 					"name": "scud",
 					"polys": 624,
 					"verts": 361
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 114,
+							"texid": 0
+						}, 
+						{
+							"polys": 328,
+							"texid": 1
+						}, 
+						{
+							"polys": 68,
+							"texid": 2
+						}, 
+						{
+							"polys": 40,
+							"texid": 3
+						}, 
+						{
+							"polys": 6,
+							"texid": 4
+						}, 
+						{
+							"polys": 68,
+							"texid": 5
+						}
+					],
 					"name": "scud",
 					"polys": 624,
 					"verts": 361

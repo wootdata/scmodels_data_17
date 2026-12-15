@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 771,
+							"texid": 0
+						}, 
+						{
+							"polys": 625,
+							"texid": 1
+						}
+					],
 					"name": "Jake",
 					"polys": 1396,
 					"verts": 728

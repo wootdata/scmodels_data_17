@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 783,
+							"texid": 0
+						}, 
+						{
+							"polys": 212,
+							"texid": 1
+						}
+					],
 					"name": "ccs_ref",
 					"polys": 995,
 					"verts": 552

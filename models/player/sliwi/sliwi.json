@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 914,
+							"texid": 0
+						}
+					],
 					"name": "sli_org_beta.002",
 					"polys": 914,
 					"verts": 473

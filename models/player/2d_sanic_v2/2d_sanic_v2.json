@@ -20,6 +20,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 0
+						}, 
+						{
+							"polys": 1,
+							"texid": 1
+						}, 
+						{
+							"polys": 2,
+							"texid": 2
+						}, 
+						{
+							"polys": 2,
+							"texid": 3
+						}, 
+						{
+							"polys": 2,
+							"texid": 4
+						}, 
+						{
+							"polys": 2,
+							"texid": 5
+						}, 
+						{
+							"polys": 2,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}, 
+						{
+							"polys": 2,
+							"texid": 8
+						}, 
+						{
+							"polys": 2,
+							"texid": 9
+						}, 
+						{
+							"polys": 2,
+							"texid": 10
+						}, 
+						{
+							"polys": 2,
+							"texid": 11
+						}, 
+						{
+							"polys": 2,
+							"texid": 12
+						}, 
+						{
+							"polys": 4,
+							"texid": 13
+						}
+					],
 					"name": "helmetnew55552",
 					"polys": 29,
 					"verts": 59

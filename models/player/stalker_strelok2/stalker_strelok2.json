@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3274,
+							"texid": 0
+						}
+					],
 					"name": "strelok_body5",
 					"polys": 3274,
 					"verts": 1655
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1776,
+							"texid": 1
+						}
+					],
 					"name": "strelok_head3",
 					"polys": 1776,
 					"verts": 934

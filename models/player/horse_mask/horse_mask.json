@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 179,
+							"texid": 0
+						}, 
+						{
+							"polys": 710,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 468,
+							"texid": 3
+						}, 
+						{
+							"polys": 626,
+							"texid": 4
+						}
+					],
 					"name": "smith3",
 					"polys": 2007,
 					"verts": 1011

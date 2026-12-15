@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 710,
+							"texid": 0
+						}, 
+						{
+							"polys": 239,
+							"texid": 1
+						}, 
+						{
+							"polys": 351,
+							"texid": 2
+						}, 
+						{
+							"polys": 239,
+							"texid": 3
+						}, 
+						{
+							"polys": 117,
+							"texid": 4
+						}
+					],
 					"name": "Pumpkin",
 					"polys": 1656,
 					"verts": 877

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 454,
+							"texid": 0
+						}
+					],
 					"name": "calfie_body_ref",
 					"polys": 454,
 					"verts": 237
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 346,
+							"texid": 0
+						}
+					],
 					"name": "calfie_head_ref",
 					"polys": 346,
 					"verts": 185
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 664,
+							"texid": 0
+						}
+					],
 					"name": "calfie_legs_ref",
 					"polys": 664,
 					"verts": 353

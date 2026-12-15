@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 589,
+							"texid": 0
+						}, 
+						{
+							"polys": 220,
+							"texid": 1
+						}, 
+						{
+							"polys": 198,
+							"texid": 2
+						}, 
+						{
+							"polys": 161,
+							"texid": 3
+						}, 
+						{
+							"polys": 22,
+							"texid": 4
+						}, 
+						{
+							"polys": 48,
+							"texid": 5
+						}, 
+						{
+							"polys": 293,
+							"texid": 6
+						}, 
+						{
+							"polys": 176,
+							"texid": 7
+						}, 
+						{
+							"polys": 24,
+							"texid": 8
+						}, 
+						{
+							"polys": 42,
+							"texid": 9
+						}, 
+						{
+							"polys": 24,
+							"texid": 10
+						}
+					],
 					"name": "JPolito",
 					"polys": 1797,
 					"verts": 914

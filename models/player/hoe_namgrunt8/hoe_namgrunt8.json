@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 725,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 4,
+							"texid": 2
+						}, 
+						{
+							"polys": 8,
+							"texid": 3
+						}, 
+						{
+							"polys": 90,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}, 
+						{
+							"polys": 25,
+							"texid": 6
+						}, 
+						{
+							"polys": 89,
+							"texid": 7
+						}
+					],
 					"name": "BLACKOPS",
 					"polys": 971,
 					"verts": 548

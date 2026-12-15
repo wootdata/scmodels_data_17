@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1618,
+							"texid": 0
+						}
+					],
 					"name": "TH_capa_azul",
 					"polys": 1618,
 					"verts": 858
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 4566,
+							"texid": 1
+						}
+					],
 					"name": "TH_capa_roja",
 					"polys": 4566,
 					"verts": 2004
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 984,
+							"texid": 2
+						}
+					],
 					"name": "TH_skirt",
 					"polys": 984,
 					"verts": 560
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 984,
+							"texid": 2
+						}
+					],
 					"name": "TH_skirt2",
 					"polys": 984,
 					"verts": 560
@@ -60,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1337,
+							"texid": 2
+						}
+					],
 					"name": "TH_ribbon",
 					"polys": 1337,
 					"verts": 778
@@ -70,6 +100,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1678,
+							"texid": 3
+						}
+					],
 					"name": "TH_face",
 					"polys": 1678,
 					"verts": 950
@@ -80,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 995,
+							"texid": 4
+						}
+					],
 					"name": "TH_hair",
 					"polys": 995,
 					"verts": 713
@@ -90,6 +132,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 570,
+							"texid": 5
+						}
+					],
 					"name": "TH_base",
 					"polys": 570,
 					"verts": 365
@@ -100,6 +148,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 160,
+							"texid": 6
+						}
+					],
 					"name": "TH_1eyes",
 					"polys": 160,
 					"verts": 97
@@ -110,6 +164,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 160,
+							"texid": 6
+						}
+					],
 					"name": "TH_2eyes",
 					"polys": 160,
 					"verts": 97
@@ -120,6 +180,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1007,
+							"texid": 7
+						}, 
+						{
+							"polys": 156,
+							"texid": 8
+						}
+					],
 					"name": "TH_foot",
 					"polys": 1163,
 					"verts": 563
@@ -130,6 +200,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1007,
+							"texid": 7
+						}, 
+						{
+							"polys": 156,
+							"texid": 8
+						}
+					],
 					"name": "TH_foot1",
 					"polys": 1163,
 					"verts": 563
@@ -140,6 +220,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 182,
+							"texid": 9
+						}
+					],
 					"name": "TH_neck",
 					"polys": 182,
 					"verts": 111
@@ -150,6 +236,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 607,
+							"texid": 9
+						}, 
+						{
+							"polys": 262,
+							"texid": 10
+						}
+					],
 					"name": "TH_legs",
 					"polys": 869,
 					"verts": 494
@@ -160,6 +256,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3534,
+							"texid": 11
+						}
+					],
 					"name": "TH_torso",
 					"polys": 3534,
 					"verts": 1822
@@ -170,6 +272,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2760,
+							"texid": 9
+						}
+					],
 					"name": "TH_arms",
 					"polys": 2760,
 					"verts": 1458

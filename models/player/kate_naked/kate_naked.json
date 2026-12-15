@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1532,
+							"texid": 0
+						}, 
+						{
+							"polys": 1762,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 3294,
 					"verts": 1653
@@ -35,6 +45,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 224,
+							"texid": 2
+						}, 
+						{
+							"polys": 539,
+							"texid": 3
+						}
+					],
 					"name": "head",
 					"polys": 763,
 					"verts": 409

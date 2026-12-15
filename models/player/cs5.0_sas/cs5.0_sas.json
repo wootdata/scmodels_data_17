@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 137,
+							"texid": 0
+						}, 
+						{
+							"polys": 134,
+							"texid": 1
+						}, 
+						{
+							"polys": 153,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 3
+						}, 
+						{
+							"polys": 166,
+							"texid": 4
+						}, 
+						{
+							"polys": 56,
+							"texid": 5
+						}
+					],
 					"name": "sas_template_sas",
 					"polys": 678,
 					"verts": 345
@@ -35,11 +61,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 6
+						}
+					],
 					"name": "sas_template_sas_pack",
 					"polys": 48,
 					"verts": 28

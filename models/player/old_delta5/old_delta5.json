@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 158,
+							"texid": 3
+						}, 
+						{
+							"polys": 93,
+							"texid": 4
+						}, 
+						{
+							"polys": 709,
+							"texid": 5
+						}
+					],
 					"name": "urban",
 					"polys": 1068,
 					"verts": 527
@@ -35,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 6
+						}
+					],
 					"name": "defuse",
 					"polys": 80,
 					"verts": 44

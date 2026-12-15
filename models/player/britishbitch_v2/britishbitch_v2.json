@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1261,
+							"texid": 0
+						}
+					],
 					"name": "AeonFlux",
 					"polys": 1261,
 					"verts": 320
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1261,
+							"texid": 0
+						}
+					],
 					"name": "AeonFlux_2",
 					"polys": 1261,
 					"verts": 320

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 644,
+							"texid": 0
+						}
+					],
 					"name": "Wasabi_Hi-ResDM1",
 					"polys": 644,
 					"verts": 343

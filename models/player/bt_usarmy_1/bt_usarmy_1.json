@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 736,
+							"texid": 0
+						}, 
+						{
+							"polys": 1780,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 2516,
 					"verts": 1314
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 2
+						}, 
+						{
+							"polys": 1074,
+							"texid": 3
+						}, 
+						{
+							"polys": 160,
+							"texid": 4
+						}
+					],
 					"name": "head",
 					"polys": 1474,
 					"verts": 786
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1900,
+							"texid": 5
+						}
+					],
 					"name": "hat",
 					"polys": 1900,
 					"verts": 1040
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2777,
+							"texid": 6
+						}
+					],
 					"name": "vest",
 					"polys": 2777,
 					"verts": 1525
@@ -65,6 +101,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1370,
+							"texid": 7
+						}, 
+						{
+							"polys": 114,
+							"texid": 8
+						}, 
+						{
+							"polys": 64,
+							"texid": 9
+						}, 
+						{
+							"polys": 147,
+							"texid": 10
+						}, 
+						{
+							"polys": 144,
+							"texid": 11
+						}
+					],
 					"name": "leg",
 					"polys": 1839,
 					"verts": 965

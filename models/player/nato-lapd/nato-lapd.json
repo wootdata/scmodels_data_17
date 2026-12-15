@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 336,
+							"texid": 0
+						}, 
+						{
+							"polys": 249,
+							"texid": 1
+						}, 
+						{
+							"polys": 70,
+							"texid": 2
+						}, 
+						{
+							"polys": 134,
+							"texid": 3
+						}, 
+						{
+							"polys": 60,
+							"texid": 4
+						}, 
+						{
+							"polys": 10,
+							"texid": 5
+						}
+					],
 					"name": "lapd",
 					"polys": 859,
 					"verts": 460
@@ -35,11 +61,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 413,
+							"texid": 6
+						}
+					],
 					"name": "nvg",
 					"polys": 413,
 					"verts": 260

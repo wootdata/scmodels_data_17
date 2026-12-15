@@ -20,6 +20,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 63,
+							"texid": 0
+						}, 
+						{
+							"polys": 6,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 2
+						}, 
+						{
+							"polys": 89,
+							"texid": 3
+						}, 
+						{
+							"polys": 222,
+							"texid": 4
+						}, 
+						{
+							"polys": 103,
+							"texid": 5
+						}, 
+						{
+							"polys": 80,
+							"texid": 6
+						}, 
+						{
+							"polys": 60,
+							"texid": 7
+						}
+					],
 					"name": "einar1",
 					"polys": 631,
 					"verts": 322

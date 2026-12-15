@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 562,
+							"texid": 0
+						}, 
+						{
+							"polys": 310,
+							"texid": 1
+						}, 
+						{
+							"polys": 146,
+							"texid": 2
+						}, 
+						{
+							"polys": 76,
+							"texid": 3
+						}
+					],
 					"name": "DC_soldier_head_mask",
 					"polys": 1094,
 					"verts": 587

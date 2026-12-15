@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 941,
+							"texid": 0
+						}
+					],
 					"name": "B2Caleb",
 					"polys": 941,
 					"verts": 509

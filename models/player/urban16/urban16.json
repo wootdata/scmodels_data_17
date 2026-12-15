@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 790,
+							"texid": 0
+						}
+					],
 					"name": "urban",
 					"polys": 790,
 					"verts": 400

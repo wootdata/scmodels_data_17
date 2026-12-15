@@ -15,6 +15,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2924,
+							"texid": 0
+						}
+					],
 					"name": "purplebody1",
 					"polys": 2924,
 					"verts": 1508
@@ -25,6 +31,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2303,
+							"texid": 0
+						}
+					],
 					"name": "purplebody2",
 					"polys": 2303,
 					"verts": 1168
@@ -35,6 +47,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3525,
+							"texid": 0
+						}
+					],
 					"name": "purplebody3",
 					"polys": 3525,
 					"verts": 1797
@@ -45,6 +63,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 221,
+							"texid": 1
+						}, 
+						{
+							"polys": 1422,
+							"texid": 2
+						}
+					],
 					"name": "purpleface",
 					"polys": 1643,
 					"verts": 858
@@ -55,6 +83,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2426,
+							"texid": 3
+						}
+					],
 					"name": "purplehair1",
 					"polys": 2426,
 					"verts": 1267
@@ -65,6 +99,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2039,
+							"texid": 3
+						}
+					],
 					"name": "purplehair2",
 					"polys": 2039,
 					"verts": 1056

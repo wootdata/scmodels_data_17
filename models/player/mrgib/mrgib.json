@@ -25,6 +25,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 57,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}, 
+						{
+							"polys": 13,
+							"texid": 2
+						}, 
+						{
+							"polys": 8,
+							"texid": 3
+						}, 
+						{
+							"polys": 186,
+							"texid": 4
+						}, 
+						{
+							"polys": 38,
+							"texid": 5
+						}, 
+						{
+							"polys": 124,
+							"texid": 6
+						}, 
+						{
+							"polys": 32,
+							"texid": 7
+						}, 
+						{
+							"polys": 51,
+							"texid": 8
+						}, 
+						{
+							"polys": 60,
+							"texid": 9
+						}, 
+						{
+							"polys": 96,
+							"texid": 10
+						}, 
+						{
+							"polys": 52,
+							"texid": 11
+						}, 
+						{
+							"polys": 122,
+							"texid": 12
+						}, 
+						{
+							"polys": 126,
+							"texid": 13
+						}
+					],
 					"name": "mrgib",
 					"polys": 977,
 					"verts": 519

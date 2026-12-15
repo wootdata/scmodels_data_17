@@ -20,16 +20,286 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 0
+						}, 
+						{
+							"polys": 36,
+							"texid": 1
+						}, 
+						{
+							"polys": 82,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 42,
+							"texid": 4
+						}, 
+						{
+							"polys": 24,
+							"texid": 5
+						}, 
+						{
+							"polys": 45,
+							"texid": 6
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 13,
+							"texid": 9
+						}, 
+						{
+							"polys": 16,
+							"texid": 10
+						}, 
+						{
+							"polys": 11,
+							"texid": 11
+						}, 
+						{
+							"polys": 44,
+							"texid": 12
+						}, 
+						{
+							"polys": 24,
+							"texid": 13
+						}, 
+						{
+							"polys": 12,
+							"texid": 14
+						}, 
+						{
+							"polys": 8,
+							"texid": 15
+						}, 
+						{
+							"polys": 8,
+							"texid": 16
+						}, 
+						{
+							"polys": 8,
+							"texid": 17
+						}, 
+						{
+							"polys": 8,
+							"texid": 18
+						}, 
+						{
+							"polys": 54,
+							"texid": 19
+						}, 
+						{
+							"polys": 28,
+							"texid": 20
+						}, 
+						{
+							"polys": 6,
+							"texid": 21
+						}, 
+						{
+							"polys": 8,
+							"texid": 22
+						}
+					],
 					"name": "player_template_biped1",
 					"polys": 663,
 					"verts": 363
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 130,
+							"texid": 0
+						}, 
+						{
+							"polys": 42,
+							"texid": 4
+						}, 
+						{
+							"polys": 24,
+							"texid": 5
+						}, 
+						{
+							"polys": 45,
+							"texid": 6
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 13,
+							"texid": 9
+						}, 
+						{
+							"polys": 16,
+							"texid": 10
+						}, 
+						{
+							"polys": 44,
+							"texid": 12
+						}, 
+						{
+							"polys": 24,
+							"texid": 13
+						}, 
+						{
+							"polys": 8,
+							"texid": 15
+						}, 
+						{
+							"polys": 8,
+							"texid": 16
+						}, 
+						{
+							"polys": 8,
+							"texid": 17
+						}, 
+						{
+							"polys": 8,
+							"texid": 18
+						}, 
+						{
+							"polys": 54,
+							"texid": 19
+						}, 
+						{
+							"polys": 28,
+							"texid": 20
+						}, 
+						{
+							"polys": 6,
+							"texid": 21
+						}, 
+						{
+							"polys": 8,
+							"texid": 22
+						}, 
+						{
+							"polys": 8,
+							"texid": 23
+						}, 
+						{
+							"polys": 16,
+							"texid": 24
+						}, 
+						{
+							"polys": 15,
+							"texid": 25
+						}, 
+						{
+							"polys": 18,
+							"texid": 26
+						}, 
+						{
+							"polys": 27,
+							"texid": 27
+						}
+					],
 					"name": "player_template_biped(Helmet)1",
 					"polys": 580,
 					"verts": 299
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 54,
+							"texid": 19
+						}, 
+						{
+							"polys": 28,
+							"texid": 20
+						}, 
+						{
+							"polys": 120,
+							"texid": 28
+						}, 
+						{
+							"polys": 106,
+							"texid": 29
+						}, 
+						{
+							"polys": 63,
+							"texid": 30
+						}, 
+						{
+							"polys": 42,
+							"texid": 4
+						}, 
+						{
+							"polys": 24,
+							"texid": 5
+						}, 
+						{
+							"polys": 45,
+							"texid": 6
+						}, 
+						{
+							"polys": 22,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 13,
+							"texid": 9
+						}, 
+						{
+							"polys": 18,
+							"texid": 10
+						}, 
+						{
+							"polys": 44,
+							"texid": 12
+						}, 
+						{
+							"polys": 24,
+							"texid": 13
+						}, 
+						{
+							"polys": 8,
+							"texid": 15
+						}, 
+						{
+							"polys": 8,
+							"texid": 16
+						}, 
+						{
+							"polys": 8,
+							"texid": 17
+						}, 
+						{
+							"polys": 8,
+							"texid": 18
+						}, 
+						{
+							"polys": 6,
+							"texid": 21
+						}, 
+						{
+							"polys": 8,
+							"texid": 22
+						}
+					],
 					"name": "player_template_biped(female)1",
 					"polys": 657,
 					"verts": 345

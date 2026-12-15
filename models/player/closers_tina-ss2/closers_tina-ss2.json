@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 366,
+							"texid": 0
+						}
+					],
 					"name": "tinass_bodycull",
 					"polys": 366,
 					"verts": 262
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 1
+						}, 
+						{
+							"polys": 1234,
+							"texid": 2
+						}
+					],
 					"name": "tinass_Head",
 					"polys": 1564,
 					"verts": 911
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2438,
+							"texid": 3
+						}, 
+						{
+							"polys": 1,
+							"texid": 4
+						}
+					],
 					"name": "tinass_hair",
 					"polys": 2439,
 					"verts": 1113
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1532,
+							"texid": 5
+						}
+					],
 					"name": "tinass_legs",
 					"polys": 1532,
 					"verts": 812
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 214,
+							"texid": 6
+						}
+					],
 					"name": "tinass_pantsu",
 					"polys": 214,
 					"verts": 129
@@ -75,6 +113,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2000,
+							"texid": 0
+						}, 
+						{
+							"polys": 828,
+							"texid": 7
+						}
+					],
 					"name": "tinass_body",
 					"polys": 2828,
 					"verts": 1548

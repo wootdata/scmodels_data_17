@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 392,
+							"texid": 0
+						}, 
+						{
+							"polys": 455,
+							"texid": 1
+						}, 
+						{
+							"polys": 223,
+							"texid": 2
+						}, 
+						{
+							"polys": 424,
+							"texid": 3
+						}, 
+						{
+							"polys": 136,
+							"texid": 4
+						}, 
+						{
+							"polys": 30,
+							"texid": 5
+						}
+					],
 					"name": "sarge_body_reference",
 					"polys": 1660,
 					"verts": 749
@@ -35,6 +61,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 374,
+							"texid": 6
+						}, 
+						{
+							"polys": 84,
+							"texid": 7
+						}, 
+						{
+							"polys": 216,
+							"texid": 8
+						}, 
+						{
+							"polys": 200,
+							"texid": 9
+						}, 
+						{
+							"polys": 360,
+							"texid": 10
+						}, 
+						{
+							"polys": 84,
+							"texid": 11
+						}
+					],
 					"name": "sarge_head_reference",
 					"polys": 1318,
 					"verts": 697

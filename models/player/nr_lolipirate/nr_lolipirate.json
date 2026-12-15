@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 0
+						}, 
+						{
+							"polys": 174,
+							"texid": 1
+						}, 
+						{
+							"polys": 174,
+							"texid": 2
+						}, 
+						{
+							"polys": 174,
+							"texid": 3
+						}, 
+						{
+							"polys": 32,
+							"texid": 4
+						}
+					],
 					"name": "LoliPirate_Faces_Ref",
 					"polys": 728,
 					"verts": 444
@@ -35,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 278,
+							"texid": 5
+						}, 
+						{
+							"polys": 1872,
+							"texid": 6
+						}
+					],
 					"name": "LoliPirate_Head_Ref",
 					"polys": 2150,
 					"verts": 1075
@@ -45,6 +77,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 596,
+							"texid": 6
+						}, 
+						{
+							"polys": 200,
+							"texid": 7
+						}, 
+						{
+							"polys": 84,
+							"texid": 8
+						}, 
+						{
+							"polys": 168,
+							"texid": 9
+						}, 
+						{
+							"polys": 38,
+							"texid": 10
+						}, 
+						{
+							"polys": 392,
+							"texid": 11
+						}, 
+						{
+							"polys": 526,
+							"texid": 12
+						}, 
+						{
+							"polys": 462,
+							"texid": 13
+						}, 
+						{
+							"polys": 360,
+							"texid": 14
+						}, 
+						{
+							"polys": 126,
+							"texid": 15
+						}
+					],
 					"name": "LoliPirate_Body_Ref",
 					"polys": 2952,
 					"verts": 1502

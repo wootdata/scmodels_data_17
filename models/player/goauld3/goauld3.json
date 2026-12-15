@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 272,
+							"texid": 0
+						}, 
+						{
+							"polys": 350,
+							"texid": 1
+						}, 
+						{
+							"polys": 200,
+							"texid": 2
+						}, 
+						{
+							"polys": 18,
+							"texid": 3
+						}
+					],
 					"name": "goauld",
 					"polys": 840,
 					"verts": 421

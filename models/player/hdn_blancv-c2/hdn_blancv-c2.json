@@ -4,6 +4,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1012,
+							"texid": 0
+						}, 
+						{
+							"polys": 122,
+							"texid": 1
+						}, 
+						{
+							"polys": 412,
+							"texid": 2
+						}, 
+						{
+							"polys": 122,
+							"texid": 3
+						}, 
+						{
+							"polys": 436,
+							"texid": 4
+						}, 
+						{
+							"polys": 412,
+							"texid": 5
+						}, 
+						{
+							"polys": 290,
+							"texid": 6
+						}, 
+						{
+							"polys": 580,
+							"texid": 7
+						}
+					],
 					"name": "head-blancv",
 					"polys": 3386,
 					"verts": 1757
@@ -14,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3146,
+							"texid": 8
+						}
+					],
 					"name": "body-blancv",
 					"polys": 3146,
 					"verts": 1607
@@ -24,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1958,
+							"texid": 8
+						}
+					],
 					"name": "body1-blancv",
 					"polys": 1958,
 					"verts": 826
@@ -34,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3410,
+							"texid": 8
+						}
+					],
 					"name": "body2-blancv",
 					"polys": 3410,
 					"verts": 1766
@@ -44,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3191,
+							"texid": 9
+						}
+					],
 					"name": "Hair-blancv",
 					"polys": 3191,
 					"verts": 1612
@@ -54,6 +112,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 662,
+							"texid": 10
+						}, 
+						{
+							"polys": 1,
+							"texid": 11
+						}
+					],
 					"name": "acce-blancv",
 					"polys": 663,
 					"verts": 360
@@ -64,6 +132,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2788,
+							"texid": 8
+						}
+					],
 					"name": "acce1-blancv",
 					"polys": 2788,
 					"verts": 1479
@@ -74,6 +148,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 380,
+							"texid": 8
+						}
+					],
 					"name": "body-blancv-cull",
 					"polys": 380,
 					"verts": 227

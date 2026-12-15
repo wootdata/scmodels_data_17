@@ -20,6 +20,80 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 82,
+							"texid": 0
+						}, 
+						{
+							"polys": 68,
+							"texid": 1
+						}, 
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 3
+						}, 
+						{
+							"polys": 50,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}, 
+						{
+							"polys": 26,
+							"texid": 6
+						}, 
+						{
+							"polys": 139,
+							"texid": 7
+						}, 
+						{
+							"polys": 204,
+							"texid": 8
+						}, 
+						{
+							"polys": 24,
+							"texid": 9
+						}, 
+						{
+							"polys": 48,
+							"texid": 10
+						}, 
+						{
+							"polys": 104,
+							"texid": 11
+						}, 
+						{
+							"polys": 64,
+							"texid": 12
+						}, 
+						{
+							"polys": 220,
+							"texid": 13
+						}, 
+						{
+							"polys": 24,
+							"texid": 14
+						}, 
+						{
+							"polys": 20,
+							"texid": 15
+						}, 
+						{
+							"polys": 76,
+							"texid": 16
+						}, 
+						{
+							"polys": 4,
+							"texid": 17
+						}
+					],
 					"name": "SCIENTIST",
 					"polys": 1349,
 					"verts": 671
@@ -30,6 +104,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 139,
+							"texid": 6
+						}, 
+						{
+							"polys": 4,
+							"texid": 17
+						}
+					],
 					"name": "SCIENTIST_INSIDE",
 					"polys": 143,
 					"verts": 93

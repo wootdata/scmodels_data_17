@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 616,
+							"texid": 0
+						}, 
+						{
+							"polys": 564,
+							"texid": 1
+						}, 
+						{
+							"polys": 140,
+							"texid": 2
+						}, 
+						{
+							"polys": 320,
+							"texid": 3
+						}, 
+						{
+							"polys": 601,
+							"texid": 4
+						}, 
+						{
+							"polys": 18,
+							"texid": 5
+						}, 
+						{
+							"polys": 411,
+							"texid": 6
+						}, 
+						{
+							"polys": 180,
+							"texid": 7
+						}, 
+						{
+							"polys": 264,
+							"texid": 8
+						}
+					],
 					"name": "body1",
 					"polys": 3114,
 					"verts": 1769

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1416,
+							"texid": 0
+						}
+					],
 					"name": "WaluigiB1",
 					"polys": 1416,
 					"verts": 806
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 1
+						}
+					],
 					"name": "Black",
 					"polys": 36,
 					"verts": 24

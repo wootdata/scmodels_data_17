@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 639,
+							"texid": 0
+						}, 
+						{
+							"polys": 1478,
+							"texid": 1
+						}
+					],
 					"name": "jq",
 					"polys": 2117,
 					"verts": 1184

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1300,
+							"texid": 0
+						}
+					],
 					"name": "csx_hostageD",
 					"polys": 1300,
 					"verts": 653

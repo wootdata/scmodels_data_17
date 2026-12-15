@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 274,
+							"texid": 0
+						}, 
+						{
+							"polys": 742,
+							"texid": 1
+						}
+					],
 					"name": "DM_trix_Reference",
 					"polys": 1016,
 					"verts": 532

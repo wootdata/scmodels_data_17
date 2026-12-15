@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1077,
+							"texid": 0
+						}, 
+						{
+							"polys": 322,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 2
+						}
+					],
 					"name": "SAS",
 					"polys": 1407,
 					"verts": 777

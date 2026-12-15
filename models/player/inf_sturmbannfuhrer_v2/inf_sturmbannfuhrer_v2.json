@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 360,
+							"texid": 0
+						}, 
+						{
+							"polys": 148,
+							"texid": 1
+						}, 
+						{
+							"polys": 340,
+							"texid": 2
+						}, 
+						{
+							"polys": 166,
+							"texid": 3
+						}, 
+						{
+							"polys": 624,
+							"texid": 4
+						}, 
+						{
+							"polys": 118,
+							"texid": 5
+						}, 
+						{
+							"polys": 176,
+							"texid": 6
+						}, 
+						{
+							"polys": 57,
+							"texid": 7
+						}, 
+						{
+							"polys": 44,
+							"texid": 8
+						}, 
+						{
+							"polys": 150,
+							"texid": 9
+						}
+					],
 					"name": "inf_sssturmbannfuhrer",
 					"polys": 2183,
 					"verts": 1132

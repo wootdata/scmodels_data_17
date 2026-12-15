@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 100,
+							"texid": 0
+						}, 
+						{
+							"polys": 549,
+							"texid": 1
+						}, 
+						{
+							"polys": 1364,
+							"texid": 2
+						}
+					],
 					"name": "minosbody",
 					"polys": 2013,
 					"verts": 1168
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1364,
+							"texid": 3
+						}
+					],
 					"name": "outer",
 					"polys": 1364,
 					"verts": 688
